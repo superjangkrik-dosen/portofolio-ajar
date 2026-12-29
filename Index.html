@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wachid Hasyim — Portofolio Ajar | Teknik Sipil, Universitas Wiralodra</title>
+<meta name="description" content="Portofolio ajar dan Tri Dharma Perguruan Tinggi Wachid Hasyim, Dosen Teknik Sipil Universitas Wiralodra Indramayu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2a4a; --teal:#0ea5a4; --bg:#f8fafc; --card:#ffffff;
+  --text:#0f172a; --muted:#64748b; --line:#e2e8f0; --shadow:0 10px 30px rgba(15,42,74,.08);
+  --amber:#f59e0b; --indigo:#6366f1; --danger:#ef4444;
+}
+html[data-theme="dark"]{
+  --bg:#0b1220; --card:#111a2e; --text:#e6edf7; --muted:#94a3b8; --line:#1e293b;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+.container{max-width:1120px;margin:0 auto;padding:0 20px}
+
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--card) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:800;color:var(--navy);font-size:1.05rem}
+html[data-theme="dark"] .brand{color:#7dd3fc}
+.nav-links{display:flex;gap:18px;font-size:.85rem;font-weight:500}
+.nav-links a{color:var(--muted);padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--teal);border-color:var(--teal)}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 14px;border-radius:10px;font-weight:600;font-size:.85rem;cursor:pointer;transition:.2s}
+.btn:hover{border-color:var(--teal);color:var(--teal)}
+.btn-primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn-primary:hover{background:#0b8a89;color:#fff}
+.btn-danger{background:var(--danger);color:#fff;border-color:var(--danger)}
+.btn-danger:hover{background:#dc2626;color:#fff}
+@media(max-width:960px){.nav-links{display:none}}
+
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.hero .badge{display:inline-block;background:color-mix(in srgb,var(--teal) 15%,transparent);color:var(--teal);font-weight:700;font-size:.75rem;padding:6px 12px;border-radius:999px;letter-spacing:.5px;text-transform:uppercase}
+.hero h1{font-size:2.6rem;line-height:1.15;margin:16px 0 10px;font-weight:800}
+.hero h1 span{color:var(--teal)}
+.hero .role{color:var(--muted);font-weight:600;margin-bottom:16px}
+.hero .tag{font-size:1.05rem;max-width:520px;color:var(--muted)}
+.hero .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.hero .avatar{aspect-ratio:3/4;border-radius:20px;background:linear-gradient(135deg,var(--navy),var(--teal));box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero .avatar img{width:100%;height:100%;object-fit:cover}
+.hero .avatar .ph{color:#fff;font-size:3rem;opacity:.6}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px}.hero .avatar{max-width:260px;margin:0 auto}.hero h1{font-size:2rem}}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+.sec-head{margin-bottom:28px}
+.sec-head .kicker{color:var(--teal);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:1px}
+.sec-head h2{font-size:1.9rem;font-weight:800;margin-top:6px}
+.sec-head p{color:var(--muted);margin-top:6px;max-width:640px}
+
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.g3,.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--teal)}
+.card .ico{font-size:1.6rem;margin-bottom:10px}
+.card h3{font-size:1.05rem;font-weight:700;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.92rem}
+.card .meta{margin-top:12px;font-size:.8rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:color-mix(in srgb,var(--teal) 12%,transparent);color:var(--teal);padding:3px 10px;border-radius:999px;font-size:.75rem;font-weight:600}
+.tri .card{border-top:4px solid var(--teal)}
+.tri .card:nth-child(2){border-top-color:var(--amber)}
+.tri .card:nth-child(3){border-top-color:var(--indigo)}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-weight:600;font-size:.82rem;cursor:pointer;transition:.2s;font-family:inherit}
+.tab.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;transition:.2s}
+.item:hover{border-color:var(--teal)}
+.item h4{font-size:.98rem;font-weight:700}
+.item .sub{color:var(--muted);font-size:.85rem;margin-top:4px}
+.item .year{font-weight:800;color:var(--teal);font-size:.85rem;white-space:nowrap}
+.stack{display:flex;flex-direction:column;gap:12px}
+
+/* MK Accordion */
+.mk-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.mk-card:hover{border-color:var(--teal)}
+.mk-head{padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.mk-head h4{font-size:.98rem;font-weight:700;margin-bottom:4px}
+.mk-head .sub{color:var(--muted);font-size:.85rem}
+.mk-head .meta{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem}
+.mk-head .arrow{color:var(--teal);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
+.mk-card.open .arrow{transform:rotate(180deg)}
+.mk-body{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.mk-body-in{padding:0 20px 20px;border-top:1px solid var(--line)}
+.mk-body-in h5{font-size:.82rem;font-weight:800;color:var(--teal);text-transform:uppercase;letter-spacing:.5px;margin:16px 0 10px}
+.materi-list{display:flex;flex-direction:column;gap:8px}
+.materi-item{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;font-size:.85rem}
+.materi-item .num{background:var(--teal);color:#fff;font-weight:800;font-size:.72rem;width:26px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.materi-item .topik{font-weight:600;flex:1}
+.materi-item .topik small{display:block;color:var(--muted);font-weight:400;font-size:.75rem;margin-top:2px}
+.materi-item .ppt{background:#f59e0b;color:#fff;padding:4px 10px;border-radius:8px;font-size:.72rem;font-weight:700;white-space:nowrap;flex-shrink:0}
+.materi-item .ppt:hover{background:#d97706}
+.materi-item .nodoc{color:var(--muted);font-size:.72rem;white-space:nowrap;flex-shrink:0}
+.empty-mat{color:var(--muted);font-size:.82rem;font-style:italic;padding:8px 0}
+
+.bkd-top{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}
+@media(max-width:860px){.bkd-top{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;box-shadow:var(--shadow)}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--teal);line-height:1}
+.stat .lbl{font-size:.78rem;color:var(--muted);margin-top:6px;font-weight:600}
+.stat:nth-child(2) .num{color:var(--amber)}
+.stat:nth-child(3) .num{color:var(--indigo)}
+.stat:nth-child(4) .num{color:var(--navy)}
+html[data-theme="dark"] .stat:nth-child(4) .num{color:#7dd3fc}
+
+.chart-wrap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+.chart-legend{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:16px;font-size:.8rem;color:var(--muted);font-weight:600}
+.chart-legend span{display:flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+.chart{display:flex;align-items:flex-end;gap:18px;height:220px;padding-top:10px;overflow-x:auto}
+.bar-group{display:flex;flex-direction:column;align-items:center;flex:1;min-width:60px;height:100%;justify-content:flex-end}
+.bars{display:flex;gap:4px;align-items:flex-end;height:100%;width:100%;justify-content:center}
+.bar{width:14px;border-radius:4px 4px 0 0;transition:height .8s cubic-bezier(.2,.8,.2,1);position:relative}
+.bar:hover::after{content:attr(data-val);position:absolute;top:-22px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;font-size:.7rem;padding:2px 6px;border-radius:4px;white-space:nowrap}
+.bar.b-ajar{background:var(--teal)}
+.bar.b-penelitian{background:var(--amber)}
+.bar.b-pengabdian{background:var(--indigo)}
+.bar-group .yr{font-size:.78rem;color:var(--muted);font-weight:700;margin-top:8px}
+
+.galeri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:860px){.galeri-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.galeri-grid{grid-template-columns:1fr}}
+.gitem{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;cursor:pointer;border:1px solid var(--line);background:linear-gradient(135deg,var(--navy),var(--teal));box-shadow:var(--shadow)}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gitem:hover img{transform:scale(1.06)}
+.gitem .cap{position:absolute;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:.82rem;font-weight:600}
+.gitem .cap small{display:block;font-weight:400;opacity:.85;font-size:.72rem}
+.gitem .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.4rem;color:#fff;opacity:.5}
+
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:88vh;border-radius:12px}
+.lb .close{position:absolute;top:20px;right:24px;color:#fff;font-size:2rem;cursor:pointer;font-weight:700}
+.lb .lcap{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:#fff;font-size:.9rem;padding:0 24px}
+
+.kontak-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:860px){.kontak-grid{grid-template-columns:1fr}}
+.kontak-item{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.kontak-item .k{font-size:1.2rem}
+.kontak-item small{display:block;color:var(--muted);font-size:.75rem}
+.kontak-item strong{font-size:.9rem}
+
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.show{opacity:1;transform:none}
+
+/* ADMIN */
+.admin-overlay{position:fixed;inset:0;background:rgba(15,42,74,.55);backdrop-filter:blur(4px);z-index:200;display:none;align-items:flex-start;justify-content:center;padding:32px 16px;overflow-y:auto}
+.admin-overlay.open{display:flex}
+.admin-box{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.4);width:100%;max-width:1000px;overflow:hidden}
+.admin-head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--teal) 8%,var(--card))}
+.admin-head h2{font-size:1.15rem;font-weight:800;display:flex;align-items:center;gap:8px}
+.admin-close{background:none;border:none;font-size:1.6rem;color:var(--muted);cursor:pointer;line-height:1;padding:4px 8px;border-radius:8px}
+.admin-close:hover{background:var(--line);color:var(--text)}
+.admin-body{display:grid;grid-template-columns:220px 1fr;min-height:460px}
+@media(max-width:720px){.admin-body{grid-template-columns:1fr}}
+.admin-side{border-right:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:4px;background:color-mix(in srgb,var(--bg) 60%,var(--card))}
+@media(max-width:720px){.admin-side{border-right:none;border-bottom:1px solid var(--line);flex-direction:row;overflow-x:auto}}
+.admin-nav{padding:10px 14px;border-radius:10px;border:none;background:none;color:var(--muted);font-weight:600;font-size:.86rem;text-align:left;cursor:pointer;transition:.2s;white-space:nowrap;font-family:inherit}
+.admin-nav:hover{background:var(--line);color:var(--text)}
+.admin-nav.active{background:var(--teal);color:#fff}
+.admin-main{padding:24px;overflow-y:auto;max-height:70vh}
+.admin-main h3{font-size:1.05rem;font-weight:800;margin-bottom:4px}
+.admin-main .hint{color:var(--muted);font-size:.82rem;margin-bottom:16px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px}
+.field input,.field textarea,.field select{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-family:inherit;font-size:.9rem;transition:.2s}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px color-mix(in srgb,var(--teal) 20%,transparent)}
+.field textarea{resize:vertical;min-height:70px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.field-row{grid-template-columns:1fr}}
+.admin-list{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
+.admin-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.admin-item .t{font-size:.88rem;font-weight:600;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.admin-item .s{font-size:.75rem;color:var(--muted);font-weight:400}
+.admin-item .acts{display:flex;gap:6px;flex-shrink:0}
+.mini-btn{border:1px solid var(--line);background:var(--card);color:var(--text);padding:5px 10px;border-radius:8px;font-size:.75rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s}
+.mini-btn:hover{border-color:var(--teal);color:var(--teal)}
+.mini-btn.del:hover{border-color:var(--danger);color:var(--danger)}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line);margin-top:18px}
+.admin-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--navy);color:#fff;padding:12px 22px;border-radius:12px;font-size:.86rem;font-weight:600;z-index:300;opacity:0;transition:.35s;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.admin-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.admin-login{padding:40px 24px;text-align:center;max-width:380px;margin:0 auto}
+.admin-login .lock{font-size:3rem;margin-bottom:12px}
+.admin-login h3{margin-bottom:6px}
+.admin-login p{color:var(--muted);font-size:.85rem;margin-bottom:18px}
+.admin-login input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-size:.95rem;margin-bottom:12px;font-family:inherit;text-align:center}
+.admin-login input:focus{outline:none;border-color:var(--teal)}
+
+/* Materi editor */
+.mat-editor{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
+.mat-row{display:grid;grid-template-columns:50px 1fr 1.5fr 30px;gap:8px;align-items:center;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+@media(max-width:600px){.mat-row{grid-template-columns:1fr;padding:10px}}
+.mat-row input{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font-family:inherit;font-size:.85rem;width:100%}
+.mat-row input:focus{outline:none;border-color:var(--teal)}
+
+@media print{
+  nav,.cta,.tabs,.btn,.nav-actions,.lb,.admin-overlay{display:none!important}
+  body{background:#fff;color:#000}
+  section{padding:18px 0;border-top:1px solid #ddd;break-inside:avoid}
+  .card,.item,.chart-wrap,.stat,.mk-card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+  .hero{padding:0 0 18px}
+  .reveal{opacity:1!important;transform:none!important}
+  .galeri-grid{grid-template-columns:repeat(3,1fr)}
+  .mk-body{max-height:none!important}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-in">
+    <div class="brand">Wachid Hasyim</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#tentang">Tentang</a>
+      <a href="#tridharma">Tri Dharma</a>
+      <a href="#bkd">BKD</a>
+      <a href="#ajar">Ajar</a>
+      <a href="#penelitian">Penelitian</a>
+      <a href="#pengabdian">Pengabdian</a>
+      <a href="#publikasi">Publikasi</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn" id="themeBtn" title="Ganti tema">🌙</button>
+      <button class="btn btn-primary" onclick="window.print()">🖨️ CV</button>
+    </div>
+  </div>
+</nav>
+
+<header class="container hero">
+  <div>
+    <span class="badge">Portofolio Ajar & Tri Dharma</span>
+    <h1 id="heroName">Wachid Hasyim, <span>S.Pd., M.Pd.</span></h1>
+    <div class="role" id="role"></div>
+    <p class="tag" id="tagline"></p>
+    <div class="cta">
+      <a href="#ajar" class="btn btn-primary">📚 Lihat Portofolio Ajar</a>
+      <a href="#kontak" class="btn">✉️ Hubungi</a>
+      <button class="btn" onclick="window.print()">⬇️ Unduh CV</button>
+    </div>
+  </div>
+  <div class="avatar">
+    <img src="assets/foto.jpg" alt="Foto Wachid Hasyim" onerror="this.style.display='none';this.parentElement.querySelector('.ph').style.display='block'">
+    <div class="ph" style="display:none">👷</div>
+  </div>
+</header>
+
+<section id="tentang">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Profil</div>
+      <h2>Tentang Saya</h2>
+      <p id="about"></p>
+    </div>
+    <div class="grid g2 reveal">
+      <div class="card">
+        <div class="ico">🎓</div>
+        <h3>Pendidikan</h3>
+        <div class="stack" id="pendidikan" style="margin-top:10px"></div>
+      </div>
+      <div class="card">
+        <div class="ico">🧠</div>
+        <h3>Bidang Keahlian</h3>
+        <div class="meta" id="keahlian" style="margin-top:12px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tridharma">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Tri Dharma Perguruan Tinggi</div>
+      <h2>Pendidikan, Penelitian, Pengabdian</h2>
+      <p>Rekap kontribusi utama pada tiga dharma perguruan tinggi.</p>
+    </div>
+    <div class="grid g3 tri reveal" id="triCards"></div>
+  </div>
+</section>
+
+<section id="bkd">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Rekap Beban Kerja Dosen</div>
+      <h2>Dashboard BKD</h2>
+      <p>Ringkasan capaian Tri Dharma per tahun akademik.</p>
+    </div>
+    <div class="bkd-top reveal" id="bkdStats"></div>
+    <div class="chart-wrap reveal">
+      <div class="chart-legend">
+        <span><i class="dot" style="background:var(--teal)"></i> Pengajaran (MK)</span>
+        <span><i class="dot" style="background:var(--amber)"></i> Penelitian</span>
+        <span><i class="dot" style="background:var(--indigo)"></i> Pengabdian</span>
+      </div>
+      <div class="chart" id="bkdChart"></div>
+    </div>
+  </div>
+</section>
+
+<section id="ajar">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Pengajaran</div>
+      <h2>Portofolio Ajar</h2>
+      <p>Mata kuliah yang diampu beserta kode, bobot SKS, semester, dan materi per pertemuan.</p>
+    </div>
+    <div class="tabs reveal" id="mkTabs"></div>
+    <div class="stack reveal" id="mkList"></div>
+  </div>
+</section>
+
+<section id="penelitian">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Penelitian</div>
+      <h2>Rekam Jejak Penelitian</h2>
+    </div>
+    <div class="stack reveal" id="penelitianList"></div>
+  </div>
+</section>
+
+<section id="pengabdian">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Pengabdian</div>
+      <h2>Pengabdian kepada Masyarakat</h2>
+    </div>
+    <div class="stack reveal" id="pengabdianList"></div>
+  </div>
+</section>
+
+<section id="publikasi">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Karya Ilmiah</div>
+      <h2>Publikasi & Karya</h2>
+    </div>
+    <div class="tabs reveal" id="pubTabs"></div>
+    <div class="stack reveal" id="publikasiList"></div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Dokumentasi</div>
+      <h2>Galeri Kegiatan</h2>
+      <p>Dokumentasi kegiatan pengajaran, penelitian, dan pengabdian kepada masyarakat.</p>
+    </div>
+    <div class="galeri-grid reveal" id="galeriGrid"></div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Kontak</div>
+      <h2>Terhubung</h2>
+      <p>Untuk kolaborasi penelitian, pengabdian, atau konsultasi akademik.</p>
+    </div>
+    <div class="kontak-grid reveal" id="kontakGrid"></div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Wachid Hasyim — Program Studi Teknik Sipil, Universitas Wiralodra Indramayu.
+</footer>
+
+<div class="lb" id="lightbox">
+  <span class="close" onclick="closeLB()">×</span>
+  <img id="lbImg" src="" alt="">
+  <div class="lcap" id="lbCap"></div>
+</div>
+
+<div class="admin-overlay" id="adminOverlay">
+  <div class="admin-box">
+    <div class="admin-head">
+      <h2>⚙️ Admin Panel</h2>
+      <button class="admin-close" onclick="closeAdmin()">×</button>
+    </div>
+    <div id="adminContent"></div>
+  </div>
+</div>
+<div class="admin-toast" id="adminToast"></div>
+
+<script>
+/* =========================================================
+   DEFAULT DATA
+   ========================================================= */
+const DEFAULT_DATA = {
+  profil: {
+    nama: "Wachid Hasyim, S.Pd., M.Pd.",
+    role: "Dosen Program Studi Teknik Sipil — Universitas Wiralodra Indramayu",
+    tagline: "Mengajar dengan riset, meneliti untuk mengajar.",
+    about: "Dosen Program Studi Teknik Sipil Universitas Wiralodra Indramayu. Fokus pada pembelajaran struktur beton, struktur kayu, ekonomi teknik, kimia teknik, serta survei dan pemetaan. Aktif melaksanakan Tri Dharma perguruan tinggi melalui pengajaran berbasis proyek, penelitian terapan bidang konstruksi, dan pengabdian kepada masyarakat di wilayah Indramayu dan sekitarnya.",
+    keahlian: ["Struktur Beton Bertulang","Struktur Kayu","Ekonomi Teknik","Kimia Teknik","Survei & Pemetaan","Manajemen Konstruksi"],
+    pendidikan: [
+      { jenjang: "S2 — Magister Pendidikan", prodi: "Universitas ...", tahun: "2020" },
+      { jenjang: "S1 — Sarjana Pendidikan", prodi: "Universitas ...", tahun: "2016" }
+    ]
+  },
+  mk: [
+    { kode:"TS-301", nama:"Struktur Beton 1", sks:3, semester:"Ganjil", deskripsi:"Konsep dasar beton bertulang, perilaku material, metode kekuatan, desain balok lentur dan geser.", rps:"#", media:"#",
+      materi:[
+        { pertemuan:1, topik:"Pengantar Beton Bertulang", ppt:"" },
+        { pertemuan:2, topik:"Sifat Mekanis Beton & Baja Tulangan", ppt:"" }
+      ]},
+    { kode:"TS-302", nama:"Struktur Beton 2", sks:3, semester:"Genap", deskripsi:"Desain kolom, pelat, tangga, dan sistem struktur beton bertulang lanjutan.", rps:"#", media:"#", materi:[] },
+    { kode:"TS-303", nama:"Struktur Kayu", sks:2, semester:"Ganjil", deskripsi:"Sifat mekanis kayu, sambungan, desain elemen tekan, tarik, lentur, dan sambungan baut.", rps:"#", media:"#", materi:[] },
+    { kode:"TS-204", nama:"Ekonomi Teknik", sks:2, semester:"Genap", deskripsi:"Analisis kelayakan proyek, nilai waktu uang, NPV, IRR, dan pengambilan keputusan investasi konstruksi.", rps:"#", media:"#", materi:[] },
+    { kode:"TS-105", nama:"Kimia Teknik", sks:2, semester:"Ganjil", deskripsi:"Dasar kimia untuk teknik sipil: stoikiometri, larutan, korosi, dan material konstruksi.", rps:"#", media:"#", materi:[] },
+    { kode:"TS-106", nama:"Survei & Pemetaan", sks:3, semester:"Genap", deskripsi:"Pengukuran poligon, waterpass, tachymetri, dan pemetaan topografi untuk pekerjaan sipil.", rps:"#", media:"#", materi:[] }
+  ],
+  penelitian: [
+    { judul:"Analisis Kinerja Struktur Beton Bertulang pada Bangunan Sekolah di Indramayu", tahun:2024, skema:"Hibah Internal", dana:"Rp10.000.000", luaran:"Artikel Sinta 4" },
+    { judul:"Pemanfaatan Limbah Lokal sebagai Material Substitusi Beton", tahun:2023, skema:"Hibah Internal", dana:"Rp8.500.000", luaran:"Prosiding Nasional" },
+    { judul:"Evaluasi Kelayakan Ekonomi Proyek Infrastruktur Desa", tahun:2022, skema:"Mandiri", dana:"-", luaran:"Artikel Jurnal" }
+  ],
+  pengabdian: [
+    { program:"Pelatihan Desain Struktur Beton Sederhana bagi Tukang Bangunan", lokasi:"Kec. Sindang, Indramayu", mitra:"Desa Sindang", tahun:2024 },
+    { program:"Pendampingan Pemetaan Batas Desa dengan Survei Topografi", lokasi:"Kec. Balongan", mitra:"Pemerintah Desa", tahun:2023 },
+    { program:"Penyuluhan Keselamatan Kerja Konstruksi", lokasi:"Indramayu", mitra:"Komunitas Tukang", tahun:2022 }
+  ],
+  publikasi: [
+    { judul:"Kinerja Lentur Balok Beton Bertulang dengan Substitusi Agregat Lokal", jenis:"Jurnal", venue:"Jurnal Teknik Sipil ...", tahun:2024, tautan:"#" },
+    { judul:"Modul Ajar Struktur Beton 1 Berbasis Proyek", jenis:"Buku", venue:"Penerbit ...", tahun:2023, tautan:"#" },
+    { judul:"Aplikasi Survei Pemetaan untuk Desa", jenis:"HKI", venue:"Hak Cipta ...", tahun:2023, tautan:"#" },
+    { judul:"Analisis Ekonomi Teknik Proyek Jalan Desa", jenis:"Prosiding", venue:"Seminar Nasional ...", tahun:2022, tautan:"#" }
+  ],
+  galeri: [
+    { src:"assets/galeri/pelatihan-2024.jpg", emoji:"👷", judul:"Pelatihan Struktur Beton", sub:"Desa Sindang, 2024", kategori:"Pengabdian" },
+    { src:"assets/galeri/pemetaan-2023.jpg", emoji:"🗺️", judul:"Pemetaan Batas Desa", sub:"Balongan, 2023", kategori:"Pengabdian" },
+    { src:"assets/galeri/praktikum-2024.jpg", emoji:"📐", judul:"Praktikum Survei", sub:"Laboratorium, 2024", kategori:"Pengajaran" },
+    { src:"assets/galeri/seminar-2023.jpg", emoji:"🎤", judul:"Seminar Nasional", sub:"Indramayu, 2023", kategori:"Penelitian" },
+    { src:"assets/galeri/lab-beton-2024.jpg", emoji:"🧪", judul:"Uji Material Beton", sub:"Lab Teknik Sipil, 2024", kategori:"Penelitian" },
+    { src:"assets/galeri/kuliah-tamu-2022.jpg", emoji:"🏛️", judul:"Kuliah Tamu", sub:"Unwir, 2022", kategori:"Pengajaran" }
+  ],
+  bkd: [
+    { tahun:"2022", ajar:5, penelitian:1, pengabdian:1 },
+    { tahun:"2023", ajar:6, penelitian:1, pengabdian:1 },
+    { tahun:"2024", ajar:6, penelitian:1, pengabdian:1 },
+    { tahun:"2025", ajar:4, penelitian:0, pengabdian:0 }
+  ],
+  kontak: {
+    email:"wachid.hasyim@unwir.ac.id",
+    orcid:"https://orcid.org/0000-0000-0000-0000",
+    scholar:"https://scholar.google.com/",
+    sinta:"https://sinta.kemdikbud.go.id/",
+    linkedin:"https://linkedin.com/in/",
+    instansi:"https://unwir.ac.id/"
+  },
+  /* Password disimpan sebagai SHA-256 hash. Default: "admin123" */
+  auth: {
+    passHash: ""
+  }
+};
+
+const STORAGE_KEY = "wachid_portofolio_data_v2";
+const DEFAULT_PASS = "admin123";
+
+let DATA = loadData();
+
+function loadData(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(raw){
+      const d = JSON.parse(raw);
+      // pastikan field baru ada (migrasi dari versi lama)
+      d.mk = (d.mk||[]).map(m => ({ ...m, materi: m.materi || [] }));
+      d.auth = d.auth || { passHash: "" };
+      return d;
+    }
+  }catch(e){}
+  return JSON.parse(JSON.stringify(DEFAULT_DATA));
+}
+function saveData(){
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(DATA));
+  renderAll();
+}
+function resetData(){
+  if(!confirm("Reset semua data ke default? Perubahan Anda akan hilang.")) return;
+  localStorage.removeItem(STORAGE_KEY);
+  DATA = JSON.parse(JSON.stringify(DEFAULT_DATA));
+  DATA.auth.passHash = "";
+  saveData();
+  toast("Data direset ke default");
+}
+
+/* =========================================================
+   UTIL
+   ========================================================= */
+const $ = s => document.querySelector(s);
+const el = (t,c,h) => { const e=document.createElement(t); if(c)e.className=c; if(h)e.innerHTML=h; return e; };
+function esc(s){
+  return String(s??"").replace(/[&<>"']/g, m => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  }[m]));
+}
+async function sha256(str){
+  const buf = new TextEncoder().encode(str);
+  const hash = await crypto.subtle.digest("SHA-256", buf);
+  return [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2,"0")).join("");
+}
+async function verifyPassword(input){
+  const inputHash = await sha256(input);
+  if(DATA.auth.passHash){
+    return inputHash === DATA.auth.passHash;
+  }
+  // fallback default
+  return input === DEFAULT_PASS;
+}
+
+/* =========================================================
+   RENDER
+   ========================================================= */
+function renderAll(){
+  renderProfil();
+  renderTriDharma();
+  renderBKD();
+  renderMK("Semua");
+  renderPenelitian();
+  renderPengabdian();
+  renderPublikasi("Semua");
+  renderGaleri();
+  renderKontak();
+}
+
+function renderProfil(){
+  const p = DATA.profil;
+  const parts = p.nama.split(",");
+  const namaUtama = parts[0];
+  const gelar = parts.slice(1).join(",").trim();
+  $("#heroName").innerHTML = gelar ? `${esc(namaUtama)}, <span>${esc(gelar)}</span>` : esc(namaUtama);
+  $("#role").textContent = p.role;
+  $("#tagline").textContent = p.tagline;
+  $("#about").textContent = p.about;
+  $("#pendidikan").innerHTML = p.pendidikan.map(x =>
+    `<div><strong>${esc(x.jenjang)}</strong><div class="sub">${esc(x.prodi)} • ${esc(x.tahun)}</div></div>`).join("");
+  $("#keahlian").innerHTML = p.keahlian.map(k => `<span class="chip">${esc(k)}</span>`).join("");
+}
+
+function renderTriDharma(){
+  $("#triCards").innerHTML = `
+    <div class="card"><div class="ico">📚</div><h3>Pendidikan & Pengajaran</h3><p>Mengampu ${DATA.mk.length} mata kuliah bidang teknik sipil dengan pendekatan berbasis proyek dan studi kasus lapangan.</p><div class="meta"><span class="chip">${DATA.mk.length} Mata Kuliah</span></div></div>
+    <div class="card"><div class="ico">🔬</div><h3>Penelitian</h3><p>${DATA.penelitian.length} penelitian terapan bidang struktur, material, dan ekonomi konstruksi.</p><div class="meta"><span class="chip">${DATA.penelitian.length} Penelitian</span></div></div>
+    <div class="card"><div class="ico">🤝</div><h3>Pengabdian Masyarakat</h3><p>${DATA.pengabdian.length} program pemberdayaan masyarakat di bidang konstruksi dan pemetaan wilayah.</p><div class="meta"><span class="chip">${DATA.pengabdian.length} Program</span></div></div>`;
+}
+
+function renderBKD(){
+  const totalAjar = DATA.bkd.reduce((a,b)=>a+Number(b.ajar||0),0);
+  const totalPen  = DATA.bkd.reduce((a,b)=>a+Number(b.penelitian||0),0);
+  const totalPeng = DATA.bkd.reduce((a,b)=>a+Number(b.pengabdian||0),0);
+  const totalAll  = totalAjar + totalPen + totalPeng;
+  $("#bkdStats").innerHTML = `
+    <div class="stat"><div class="num">${totalAjar}</div><div class="lbl">Total Pengajaran</div></div>
+    <div class="stat"><div class="num">${totalPen}</div><div class="lbl">Total Penelitian</div></div>
+    <div class="stat"><div class="num">${totalPeng}</div><div class="lbl">Total Pengabdian</div></div>
+    <div class="stat"><div class="num">${totalAll}</div><div class="lbl">Total Kegiatan</div></div>`;
+  const maxVal = Math.max(...DATA.bkd.flatMap(d => [Number(d.ajar||0), Number(d.penelitian||0), Number(d.pengabdian||0)]), 1);
+  $("#bkdChart").innerHTML = DATA.bkd.map(d => `
+    <div class="bar-group">
+      <div class="bars">
+        <div class="bar b-ajar" style="height:${(d.ajar/maxVal)*100}%" data-val="Ajar: ${d.ajar}"></div>
+        <div class="bar b-penelitian" style="height:${(d.penelitian/maxVal)*100}%" data-val="Penelitian: ${d.penelitian}"></div>
+        <div class="bar b-pengabdian" style="height:${(d.pengabdian/maxVal)*100}%" data-val="Pengabdian: ${d.pengabdian}"></div>
+      </div>
+      <div class="yr">${esc(d.tahun)}</div>
+    </div>`).join("");
+}
+
+let currentMKSem = "Semua";
+function renderMKTabs(){
+  const sems = ["Semua", ...new Set(DATA.mk.map(m => m.semester))];
+  $("#mkTabs").innerHTML = "";
+  sems.forEach(s => {
+    const t = el("button","tab"+(s===currentMKSem?" active":""), s);
+    t.onclick = () => { currentMKSem = s; renderMKTabs(); renderMK(s); };
+    $("#mkTabs").appendChild(t);
+  });
+}
+function renderMK(sem){
+  renderMKTabs();
+  const list = sem==="Semua" ? DATA.mk : DATA.mk.filter(m => m.semester===sem);
+  if(!list.length){
+    $("#mkList").innerHTML = `<p style="color:var(--muted)">Belum ada mata kuliah.</p>`;
+    return;
+  }
+  $("#mkList").innerHTML = list.map((m, idx) => {
+    const materi = (m.materi||[]).slice().sort((a,b)=>(a.pertemuan||0)-(b.pertemuan||0));
+    const materiHTML = materi.length ? materi.map(x => `
+      <div class="materi-item">
+        <span class="num">${x.pertemuan||"-"}</span>
+        <div class="topik">${esc(x.topik||"(tanpa topik)")}${x.catatan?`<small>${esc(x.catatan)}</small>`:""}</div>
+        ${x.ppt ? `<a class="ppt" href="${esc(x.ppt)}" target="_blank" rel="noopener">📎 PPTX</a>` : `<span class="nodoc">—</span>`}
+      </div>`).join("") : `<div class="empty-mat">Belum ada materi pertemuan.</div>`;
+    return `
+      <div class="mk-card" data-idx="${idx}">
+        <div class="mk-head" onclick="toggleMK(this)">
+          <div>
+            <h4>${esc(m.nama)} <span class="chip">${esc(m.kode)}</span></h4>
+            <div class="sub">${esc(m.deskripsi||"")}</div>
+            <div class="meta">
+              <span class="chip">${m.sks} SKS</span>
+              <span class="chip">Semester ${esc(m.semester)}</span>
+              ${m.rps && m.rps!=="#" ? `<a href="${esc(m.rps)}" class="chip" style="text-decoration:none">📄 RPS</a>` : ""}
+              ${m.media && m.media!=="#" ? `<a href="${esc(m.media)}" class="chip" style="text-decoration:none">🎬 Media Ajar</a>` : ""}
+              <span class="chip">${materi.length} pertemuan</span>
+            </div>
+          </div>
+          <span class="arrow">⌄</span>
+        </div>
+        <div class="mk-body">
+          <div class="mk-body-in">
+            <h5>Materi per Pertemuan</h5>
+            <div class="materi-list">${materiHTML}</div>
+          </div>
+        </div>
+      </div>`;
+  }).join("");
+}
+function toggleMK(el){
+  const card = el.closest(".mk-card");
+  const body = card.querySelector(".mk-body");
+  const isOpen = card.classList.contains("open");
+  if(isOpen){
+    card.classList.remove("open");
+    body.style.maxHeight = "0";
+  } else {
+    card.classList.add("open");
+    body.style.maxHeight = body.scrollHeight + "px";
+  }
+}
+
+function renderPenelitian(){
+  $("#penelitianList").innerHTML = DATA.penelitian.length ? DATA.penelitian.map(p => `
+    <div class="item"><div>
+      <h4>${esc(p.judul)}</h4>
+      <div class="sub">${esc(p.skema)} • Dana: ${esc(p.dana)} • Luaran: ${esc(p.luaran)}</div>
+    </div><div class="year">${esc(p.tahun)}</div></div>`).join("") : `<p style="color:var(--muted)">Belum ada penelitian.</p>`;
+}
+
+function renderPengabdian(){
+  $("#pengabdianList").innerHTML = DATA.pengabdian.length ? DATA.pengabdian.map(p => `
+    <div class="item"><div>
+      <h4>${esc(p.program)}</h4>
+      <div class="sub">📍 ${esc(p.lokasi)} • Mitra: ${esc(p.mitra)}</div>
+    </div><div class="year">${esc(p.tahun)}</div></div>`).join("") : `<p style="color:var(--muted)">Belum ada pengabdian.</p>`;
+}
+
+let currentPubJenis = "Semua";
+function renderPubTabs(){
+  const jenis = ["Semua", ...new Set(DATA.publikasi.map(p => p.jenis))];
+  $("#pubTabs").innerHTML = "";
+  jenis.forEach(j => {
+    const t = el("button","tab"+(j===currentPubJenis?" active":""), j);
+    t.onclick = () => { currentPubJenis = j; renderPubTabs(); renderPublikasi(j); };
+    $("#pubTabs").appendChild(t);
+  });
+}
+function renderPublikasi(j){
+  renderPubTabs();
+  const list = j==="Semua" ? DATA.publikasi : DATA.publikasi.filter(p => p.jenis===j);
+  $("#publikasiList").innerHTML = list.length ? list.map(p => `
+    <div class="item"><div>
+      <h4>${esc(p.judul)}</h4>
+      <div class="sub"><span class="chip">${esc(p.jenis)}</span> ${esc(p.venue)}</div>
+    </div><div class="year">${esc(p.tahun)}</div></div>`).join("") : `<p style="color:var(--muted)">Belum ada publikasi.</p>`;
+}
+
+function renderGaleri(){
+  $("#galeriGrid").innerHTML = DATA.galeri.length ? DATA.galeri.map((g,i) => `
+    <div class="gitem" onclick="openLB(${i})">
+      <img src="${esc(g.src)}" alt="${esc(g.judul)}" onerror="this.style.display='none';this.parentElement.querySelector('.ph').style.display='flex'">
+      <div class="ph" style="display:none">${g.emoji||"🖼️"}</div>
+      <div class="cap">${esc(g.judul)}<small>${esc(g.sub)} • ${esc(g.kategori)}</small></div>
+    </div>`).join("") : `<p style="color:var(--muted)">Belum ada foto.</p>`;
+}
+
+function renderKontak(){
+  const k = DATA.kontak;
+  const items = [
+    ["✉️","Email", k.email, "mailto:"+k.email],
+    ["🆔","ORCID", "Profil ORCID", k.orcid],
+    ["🎓","Google Scholar", "Profil Scholar", k.scholar],
+    ["📊","SINTA", "Profil SINTA", k.sinta],
+    ["💼","LinkedIn", "Profil LinkedIn", k.linkedin],
+    ["🏛️","Institusi", "Universitas Wiralodra", k.instansi]
+  ];
+  $("#kontakGrid").innerHTML = items.map(([ico,label,val,href]) => `
+    <a class="kontak-item" href="${esc(href)}" target="_blank" rel="noopener">
+      <span class="k">${ico}</span>
+      <span><small>${label}</small><strong>${esc(val)}</strong></span>
+    </a>`).join("");
+}
+
+/* LIGHTBOX */
+function openLB(i){
+  const g = DATA.galeri[i];
+  $("#lbImg").src = g.src;
+  $("#lbCap").textContent = `${g.judul} — ${g.sub}`;
+  $("#lightbox").classList.add("open");
+}
+function closeLB(){ $("#lightbox").classList.remove("open"); }
+document.addEventListener("keydown", e => { if(e.key==="Escape") closeLB(); });
+$("#lightbox").addEventListener("click", e => { if(e.target.id==="lightbox") closeLB(); });
+
+/* TEMA */
+const themeBtn = $("#themeBtn");
+const savedTheme = localStorage.getItem("theme");
+if(savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+themeBtn.textContent = document.documentElement.getAttribute("data-theme")==="dark" ? "☀️" : "🌙";
+themeBtn.onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme")==="dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", cur);
+  localStorage.setItem("theme", cur);
+  themeBtn.textContent = cur==="dark" ? "☀️" : "🌙";
+};
+
+/* REVEAL */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add("show"); io.unobserve(e.target); } });
+}, { threshold: .12 });
+document.querySelectorAll(".reveal").forEach(x => io.observe(x));
+
+/* ACTIVE NAV */
+const navLinks = document.querySelectorAll(".nav-links a");
+const sections = [...document.querySelectorAll("section[id]")];
+window.addEventListener("scroll", () => {
+  let cur = "";
+  sections.forEach(s => { if(window.scrollY >= s.offsetTop - 120) cur = s.id; });
+  navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href")==="#"+cur));
+});
+
+$("#year").textContent = new Date().getFullYear();
+
+/* =========================================================
+   ADMIN — AKSES VIA #/adminku / /adminku / Ctrl+Shift+A
+   ========================================================= */
+let adminLoggedIn = sessionStorage.getItem("admin_logged") === "1";
+let adminTab = "profil";
+
+function isAdminRoute(){
+  return location.hash === "#/adminku" || location.pathname.toLowerCase().includes("adminku");
+}
+function openAdmin(){
+  $("#adminOverlay").classList.add("open");
+  if(!adminLoggedIn) renderAdminLogin();
+  else renderAdmin();
+}
+function closeAdmin(){
+  $("#adminOverlay").classList.remove("open");
+  // bersihkan hash route agar kembali ke beranda
+  if(location.hash === "#/adminku"){
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+}
+function toast(msg){
+  const t = $("#adminToast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+// Cek route saat load & saat hash berubah
+function checkAdminRoute(){
+  if(isAdminRoute()) openAdmin();
+}
+window.addEventListener("hashchange", checkAdminRoute);
+window.addEventListener("load", () => {
+  checkAdminRoute();
+  // Jika di-host dengan rewrite ke /adminku dan belum ada hash, set agar konsisten
+  if(location.pathname.toLowerCase().includes("adminku") && location.hash !== "#/adminku"){
+    history.replaceState(null, "", location.pathname + location.search + "#/adminku");
+  }
+});
+
+// Shortcut rahasia
+document.addEventListener("keydown", e => {
+  if(e.ctrlKey && e.shiftKey && e.key.toLowerCase()==="a"){
+    e.preventDefault(); openAdmin();
+  }
+});
+$("#adminOverlay").addEventListener("click", e => { if(e.target.id==="adminOverlay") closeAdmin(); });
+
+/* LOGIN */
+function renderAdminLogin(){
+  $("#adminContent").innerHTML = `
+    <div class="admin-login">
+      <div class="lock">🔒</div>
+      <h3>Masuk Admin</h3>
+      <p>Masukkan kata sandi untuk mengelola konten.</p>
+      <input type="password" id="adminPass" placeholder="Kata sandi" autocomplete="off">
+      <button class="btn btn-primary" style="width:100%" onclick="tryLogin()">Masuk</button>
+      <p style="margin-top:14px;font-size:.75rem;color:var(--muted)">Lupa password? Hapus localStorage browser atau reset data.</p>
+    </div>`;
+  setTimeout(() => {
+    const inp = $("#adminPass");
+    if(inp){ inp.focus(); inp.onkeydown = e => { if(e.key==="Enter") tryLogin(); }; }
+  }, 50);
+}
+async function tryLogin(){
+  const val = $("#adminPass").value;
+  const ok = await verifyPassword(val);
+  if(ok){
+    adminLoggedIn = true;
+    sessionStorage.setItem("admin_logged","1");
+    renderAdmin();
+    toast("Selamat datang, Admin 👋");
+  } else {
+    toast("Kata sandi salah ❌");
+  }
+}
+
+/* ADMIN TABS */
+const ADMIN_TABS = [
+  ["profil","👤 Profil"],
+  ["mk","📚 Mata Kuliah"],
+  ["penelitian","🔬 Penelitian"],
+  ["pengabdian","🤝 Pengabdian"],
+  ["publikasi","📄 Publikasi"],
+  ["bkd","📊 BKD"],
+  ["galeri","🖼️ Galeri"],
+  ["kontak","🔗 Kontak"],
+  ["password","🔑 Ganti Password"],
+  ["backup","💾 Backup/Import"]
+];
+
+function renderAdmin(){
+  const navHTML = ADMIN_TABS.map(([k,l]) =>
+    `<button class="admin-nav${adminTab===k?" active":""}" onclick="setAdminTab('${k}')">${l}</button>`).join("");
+  $("#adminContent").innerHTML = `
+    <div class="admin-body">
+      <div class="admin-side">${navHTML}</div>
+      <div class="admin-main" id="adminMain"></div>
+    </div>`;
+  renderAdminTab();
+}
+function setAdminTab(k){ adminTab = k; renderAdmin(); }
+
+function renderAdminTab(){
+  const m = $("#adminMain");
+  switch(adminTab){
+    case "profil": m.innerHTML = adminProfil(); break;
+    case "mk": m.innerHTML = adminMK(); refreshAMK(); break;
+    case "penelitian": m.innerHTML = adminPenelitian(); refreshAPen(); break;
+    case "pengabdian": m.innerHTML = adminPengabdian(); refreshAPeng(); break;
+    case "publikasi": m.innerHTML = adminPublikasi(); refreshAPub(); break;
+    case "bkd": m.innerHTML = adminBKD(); refreshABKD(); break;
+    case "galeri": m.innerHTML = adminGaleri(); refreshAGal(); break;
+    case "kontak": m.innerHTML = adminKontak(); break;
+    case "password": m.innerHTML = adminPassword(); break;
+    case "backup": m.innerHTML = adminBackup(); break;
+  }
+}
+
+/* ---------- PROFIL ---------- */
+function adminProfil(){
+  const p = DATA.profil;
+  return `
+    <h3>Edit Profil</h3>
+    <p class="hint">Ubah nama, jabatan, tagline, tentang, keahlian, dan pendidikan.</p>
+    <div class="field"><label>Nama Lengkap + Gelar</label><input id="pNama" value="${esc(p.nama)}"></div>
+    <div class="field"><label>Jabatan / Institusi</label><input id="pRole" value="${esc(p.role)}"></div>
+    <div class="field"><label>Tagline</label><input id="pTagline" value="${esc(p.tagline)}"></div>
+    <div class="field"><label>Tentang</label><textarea id="pAbout">${esc(p.about)}</textarea></div>
+    <div class="field"><label>Keahlian (pisahkan dengan koma)</label><input id="pKeahlian" value="${esc(p.keahlian.join(", "))}"></div>
+    <div class="field"><label>Pendidikan (satu per baris: jenjang | prodi | tahun)</label>
+      <textarea id="pPend" rows="4">${esc(p.pendidikan.map(x=>`${x.jenjang} | ${x.prodi} | ${x.tahun}`).join("\n"))}</textarea>
+    </div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="saveProfil()">💾 Simpan Profil</button>
+    </div>`;
+}
+function saveProfil(){
+  DATA.profil.nama = $("#pNama").value.trim();
+  DATA.profil.role = $("#pRole").value.trim();
+  DATA.profil.tagline = $("#pTagline").value.trim();
+  DATA.profil.about = $("#pAbout").value.trim();
+  DATA.profil.keahlian = $("#pKeahlian").value.split(",").map(s=>s.trim()).filter(Boolean);
+  DATA.profil.pendidikan = $("#pPend").value.split("\n").map(l=>{
+    const [a,b,c] = l.split("|").map(s=>s.trim());
+    return { jenjang:a||"", prodi:b||"", tahun:c||"" };
+  }).filter(x=>x.jenjang||x.prodi);
+  saveData();
+  toast("Profil tersimpan ✅");
+}
+
+/* ---------- MATA KULIAH + MATERI ---------- */
+function adminMK(){
+  return `
+    <h3>Mata Kuliah</h3>
+    <p class="hint">Kelola mata kuliah dan materi per pertemuan (termasuk link PPTX Google Drive).</p>
+    <div class="admin-list" id="amkList"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="editMK(-1)">➕ Tambah Mata Kuliah</button>
+    </div>
+    <div id="amkForm" style="margin-top:18px"></div>`;
+}
+function refreshAMK(){
+  const l = $("#amkList");
+  if(!l) return;
+  l.innerHTML = DATA.mk.map((m,i) => {
+    const matCount = (m.materi||[]).length;
+    return `
+    <div class="admin-item">
+      <div class="t">${esc(m.nama)} <span class="s">• ${esc(m.kode)} • ${m.sks} SKS • ${esc(m.semester)} • ${matCount} materi</span></div>
+      <div class="acts">
+        <button class="mini-btn" onclick="editMK(${i})">✏️</button>
+        <button class="mini-btn del" onclick="delMK(${i})">🗑️</button>
+      </div>
+    </div>`;
+  }).join("") || `<p style="color:var(--muted);font-size:.85rem">Belum ada mata kuliah.</p>`;
+}
+function editMK(i){
+  const m = i>=0 ? DATA.mk[i] : { kode:"", nama:"", sks:3, semester:"Ganjil", deskripsi:"", rps:"#", media:"#", materi:[] };
+  // clone materi agar edit tidak langsung mengubah
+  const materi = JSON.parse(JSON.stringify(m.materi||[])).sort((a,b)=>(a.pertemuan||0)-(b.pertemuan||0));
+
+  $("#amkForm").innerHTML = `
+    <div class="field-row">
+      <div class="field"><label>Kode MK</label><input id="mkKode" value="${esc(m.kode)}"></div>
+      <div class="field"><label>Nama MK</label><input id="mkNama" value="${esc(m.nama)}"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>SKS</label><input id="mkSks" type="number" min="1" max="6" value="${m.sks}"></div>
+      <div class="field"><label>Semester</label>
+        <select id="mkSem">
+          <option${m.semester==="Ganjil"?" selected":""}>Ganjil</option>
+          <option${m.semester==="Genap"?" selected":""}>Genap</option>
+        </select>
+      </div>
+    </div>
+    <div class="field"><label>Deskripsi</label><textarea id="mkDesc">${esc(m.deskripsi)}</textarea></div>
+    <div class="field-row">
+      <div class="field"><label>Link RPS</label><input id="mkRps" value="${esc(m.rps)}"></div>
+      <div class="field"><label>Link Media Ajar</label><input id="mkMedia" value="${esc(m.media)}"></div>
+    </div>
+    <div class="field">
+      <label>Materi per Pertemuan (Pertemuan | Topik | Link PPTX G-Drive | Catatan)</label>
+      <div class="mat-editor" id="matEditor"></div>
+      <button class="btn" onclick="addMatRow()">➕ Tambah Pertemuan</button>
+    </div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="saveMK(${i})">💾 Simpan</button>
+      <button class="btn" onclick="cancelMKForm()">Batal</button>
+    </div>`;
+
+  // render materi rows
+  const editor = $("#matEditor");
+  const pushRow = (x) => {
+    const row = document.createElement("div");
+    row.className = "mat-row";
+    row.innerHTML = `
+      <input type="number" class="m-pert" placeholder="Pert." value="${x.pertemuan||""}" min="1" max="20">
+      <input type="text" class="m-topik" placeholder="Topik materi" value="${esc(x.topik||"")}">
+      <input type="text" class="m-ppt" placeholder="https://drive.google.com/..." value="${esc(x.ppt||"")}">
+      <button class="mini-btn del" onclick="this.closest('.mat-row').remove()">×</button>
+    `;
+    editor.appendChild(row);
+  };
+  if(materi.length) materi.forEach(pushRow);
+  else pushRow({ pertemuan:1, topik:"", ppt:"" });
+
+  refreshAMK();
+}
+function addMatRow(){
+  const editor = $("#matEditor");
+  const count = editor.querySelectorAll(".mat-row").length;
+  const row = document.createElement("div");
+  row.className = "mat-row";
+  row.innerHTML = `
+    <input type="number" class="m-pert" placeholder="Pert." value="${count+1}" min="1" max="20">
+    <input type="text" class="m-topik" placeholder="Topik materi" value="">
+    <input type="text" class="m-ppt" placeholder="https://drive.google.com/..." value="">
+    <button class="mini-btn del" onclick="this.closest('.mat-row').remove()">×</button>
+  `;
+  editor.appendChild(row);
+}
+function cancelMKForm(){ $("#amkForm").innerHTML = ""; }
+function saveMK(i){
+  // ambil materi dari editor
+  const editor = $("#matEditor");
+  const materi = [];
+  editor.querySelectorAll(".mat-row").forEach(row => {
+    const pert = Number(row.querySelector(".m-pert").value) || 0;
+    const topik = row.querySelector(".m-topik").value.trim();
+    const ppt = row.querySelector(".m-ppt").value.trim();
+    if(pert || topik || ppt){
+      materi.push({ pertemuan: pert, topik, ppt });
+    }
+  });
+  materi.sort((a,b)=>(a.pertemuan||0)-(b.pertemuan||0));
+
+  const obj = {
+    kode: $("#mkKode").value.trim(),
+    nama: $("#mkNama").value.trim(),
+    sks: Number($("#mkSks").value)||0,
+    semester: $("#mkSem").value,
+    deskripsi: $("#mkDesc").value.trim(),
+    rps: $("#mkRps").value.trim()||"#",
+    media: $("#mkMedia").value.trim()||"#",
+    materi
+  };
+  if(!obj.nama){ toast("Nama MK wajib diisi"); return; }
+  if(i>=0) DATA.mk[i] = obj; else DATA.mk.push(obj);
+  saveData();
+  $("#amkForm").innerHTML = "";
+  refreshAMK();
+  toast("Mata kuliah & materi tersimpan ✅");
+}
+function delMK(i){
+  if(!confirm(`Hapus "${DATA.mk[i].nama}" beserta semua materinya?`)) return;
+  DATA.mk.splice(i,1);
+  saveData();
+  refreshAMK();
+  toast("Terhapus 🗑️");
+}
+
+/* ---------- PENELITIAN ---------- */
+function adminPenelitian(){
+  return `
+    <h3>Penelitian</h3>
+    <p class="hint">Kelola daftar penelitian.</p>
+    <div class="admin-list" id="apenList"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="editPen(-1)">➕ Tambah Penelitian</button>
+    </div>
+    <div id="apenForm" style="margin-top:18px"></div>`;
+}
+function refreshAPen(){
+  const l = $("#apenList");
+  if(!l) return;
+  l.innerHTML = DATA.penelitian.map((p,i) => `
+    <div class="admin-item">
+      <div class="t">${esc(p.judul)} <span class="s">• ${esc(p.tahun)} • ${esc(p.skema)}</span></div>
+      <div class="acts">
+        <button class="mini-btn" onclick="editPen(${i})">✏️</button>
+        <button class="mini-btn del" onclick="delPen(${i})">🗑️</button>
+      </div>
+    </div>`).join("") || `<p style="color:var(--muted);font-size:.85rem">Belum ada penelitian.</p>`;
+}
+function editPen(i){
+  const p = i>=0 ? DATA.penelitian[i] : { judul:"", tahun:new Date().getFullYear(), skema:"", dana:"", luaran:"" };
+  $("#apenForm").innerHTML = `
+    <div class="field"><label>Judul</label><input id="penJudul" value="${esc(p.judul)}"></div>
+    <div class="field-row">
+      <div class="field"><label>Tahun</label><input id="penTahun" type="number" value="${p.tahun}"></div>
+      <div class="field"><label>Skema</label><input id="penSkema" value="${esc(p.skema)}"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Dana</label><input id="penDana" value="${esc(p.dana)}"></div>
+      <div class="field"><label>Luaran</label><input id="penLuaran" value="${esc(p.luaran)}"></div>
+    </div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="savePen(${i})">💾 Simpan</button>
+      <button class="btn" onclick="cancelPenForm()">Batal</button>
+    </div>`;
+  refreshAPen();
+}
+function cancelPenForm(){ $("#apenForm").innerHTML = ""; }
+function savePen(i){
+  const obj = {
+    judul: $("#penJudul").value.trim(),
+    tahun: Number($("#penTahun").value)||new Date().getFullYear(),
+    skema: $("#penSkema").value.trim(),
+    dana: $("#penDana").value.trim(),
+    luaran: $("#penLuaran").value.trim()
+  };
+  if(!obj.judul){ toast("Judul wajib diisi"); return; }
+  if(i>=0) DATA.penelitian[i] = obj; else DATA.penelitian.push(obj);
+  saveData();
+  $("#apenForm").innerHTML = "";
+  refreshAPen();
+  toast("Penelitian tersimpan ✅");
+}
+function delPen(i){
+  if(!confirm("Hapus penelitian ini?")) return;
+  DATA.penelitian.splice(i,1);
+  saveData();
+  refreshAPen();
+  toast("Terhapus 🗑️");
+}
+
+/* ---------- PENGABDIAN ---------- */
+function adminPengabdian(){
+  return `
+    <h3>Pengabdian</h3>
+    <p class="hint">Kelola daftar pengabdian kepada masyarakat.</p>
+    <div class="admin-list" id="apengList"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="editPeng(-1)">➕ Tambah Pengabdian</button>
+    </div>
+    <div id="apengForm" style="margin-top:18px"></div>`;
+}
+function refreshAPeng(){
+  const l = $("#apengList");
+  if(!l) return;
+  l.innerHTML = DATA.pengabdian.map((p,i) => `
+    <div class="admin-item">
+      <div class="t">${esc(p.program)} <span class="s">• ${esc(p.tahun)} • ${esc(p.lokasi)}</span></div>
+      <div class="acts">
+        <button class="mini-btn" onclick="editPeng(${i})">✏️</button>
+        <button class="mini-btn del" onclick="delPeng(${i})">🗑️</button>
+      </div>
+    </div>`).join("") || `<p style="color:var(--muted);font-size:.85rem">Belum ada pengabdian.</p>`;
+}
+function editPeng(i){
+  const p = i>=0 ? DATA.pengabdian[i] : { program:"", lokasi:"", mitra:"", tahun:new Date().getFullYear() };
+  $("#apengForm").innerHTML = `
+    <div class="field"><label>Program</label><input id="pengProgram" value="${esc(p.program)}"></div>
+    <div class="field-row">
+      <div class="field"><label>Lokasi</label><input id="pengLokasi" value="${esc(p.lokasi)}"></div>
+      <div class="field"><label>Mitra</label><input id="pengMitra" value="${esc(p.mitra)}"></div>
+    </div>
+    <div class="field"><label>Tahun</label><input id="pengTahun" type="number" value="${p.tahun}"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="savePeng(${i})">💾 Simpan</button>
+      <button class="btn" onclick="cancelPengForm()">Batal</button>
+    </div>`;
+  refreshAPeng();
+}
+function cancelPengForm(){ $("#apengForm").innerHTML = ""; }
+function savePeng(i){
+  const obj = {
+    program: $("#pengProgram").value.trim(),
+    lokasi: $("#pengLokasi").value.trim(),
+    mitra: $("#pengMitra").value.trim(),
+    tahun: Number($("#pengTahun").value)||new Date().getFullYear()
+  };
+  if(!obj.program){ toast("Program wajib diisi"); return; }
+  if(i>=0) DATA.pengabdian[i] = obj; else DATA.pengabdian.push(obj);
+  saveData();
+  $("#apengForm").innerHTML = "";
+  refreshAPeng();
+  toast("Pengabdian tersimpan ✅");
+}
+function delPeng(i){
+  if(!confirm("Hapus pengabdian ini?")) return;
+  DATA.pengabdian.splice(i,1);
+  saveData();
+  refreshAPeng();
+  toast("Terhapus 🗑️");
+}
+
+/* ---------- PUBLIKASI ---------- */
+function adminPublikasi(){
+  return `
+    <h3>Publikasi</h3>
+    <p class="hint">Kelola daftar publikasi & karya ilmiah.</p>
+    <div class="admin-list" id="apubList"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="editPub(-1)">➕ Tambah Publikasi</button>
+    </div>
+    <div id="apubForm" style="margin-top:18px"></div>`;
+}
+function refreshAPub(){
+  const l = $("#apubList");
+  if(!l) return;
+  l.innerHTML = DATA.publikasi.map((p,i) => `
+    <div class="admin-item">
+      <div class="t">${esc(p.judul)} <span class="s">• ${esc(p.jenis)} • ${esc(p.tahun)}</span></div>
+      <div class="acts">
+        <button class="mini-btn" onclick="editPub(${i})">✏️</button>
+        <button class="mini-btn del" onclick="delPub(${i})">🗑️</button>
+      </div>
+    </div>`).join("") || `<p style="color:var(--muted);font-size:.85rem">Belum ada publikasi.</p>`;
+}
+function editPub(i){
+  const p = i>=0 ? DATA.publikasi[i] : { judul:"", jenis:"Jurnal", venue:"", tahun:new Date().getFullYear(), tautan:"#" };
+  $("#apubForm").innerHTML = `
+    <div class="field"><label>Judul</label><input id="pubJudul" value="${esc(p.judul)}"></div>
+    <div class="field-row">
+      <div class="field"><label>Jenis</label>
+        <select id="pubJenis">
+          ${["Jurnal","Buku","HKI","Prosiding","Lainnya"].map(j=>`<option${p.jenis===j?" selected":""}>${j}</option>`).join("")}
+        </select>
+      </div>
+      <div class="field"><label>Tahun</label><input id="pubTahun" type="number" value="${p.tahun}"></div>
+    </div>
+    <div class="field"><label>Venue / Penerbit</label><input id="pubVenue" value="${esc(p.venue)}"></div>
+    <div class="field"><label>Tautan</label><input id="pubTautan" value="${esc(p.tautan)}"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="savePub(${i})">💾 Simpan</button>
+      <button class="btn" onclick="cancelPubForm()">Batal</button>
+    </div>`;
+  refreshAPub();
+}
+function cancelPubForm(){ $("#apubForm").innerHTML = ""; }
+function savePub(i){
+  const obj = {
+    judul: $("#pubJudul").value.trim(),
+    jenis: $("#pubJenis").value,
+    venue: $("#pubVenue").value.trim(),
+    tahun: Number($("#pubTahun").value)||new Date().getFullYear(),
+    tautan: $("#pubTautan").value.trim()||"#"
+  };
+  if(!obj.judul){ toast("Judul wajib diisi"); return; }
+  if(i>=0) DATA.publikasi[i] = obj; else DATA.publikasi.push(obj);
+  saveData();
+  $("#apubForm").innerHTML = "";
+  refreshAPub();
+  toast("Publikasi tersimpan ✅");
+}
+function delPub(i){
+  if(!confirm("Hapus publikasi ini?")) return;
+  DATA.publikasi.splice(i,1);
+  saveData();
+  refreshAPub();
+  toast("Terhapus 🗑️");
+}
+
+/* ---------- BKD ---------- */
+function adminBKD(){
+  return `
+    <h3>Rekap BKD</h3>
+    <p class="hint">Isi jumlah kegiatan per tahun. Statistik & grafik diperbarui otomatis.</p>
+    <div class="admin-list" id="abkdList"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="addBKD()">➕ Tambah Tahun</button>
+      <button class="btn" onclick="saveBKD()">💾 Simpan Semua</button>
+    </div>`;
+}
+function refreshABKD(){
+  const l = $("#abkdList");
+  if(!l) return;
+  l.innerHTML = DATA.bkd.map((d,i) => `
+    <div class="admin-item" style="flex-wrap:wrap">
+      <input type="number" id="bkdT${i}" value="${esc(d.tahun)}" style="width:90px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font-family:inherit" placeholder="Tahun">
+      <input type="number" id="bkdA${i}" value="${d.ajar}" min="0" style="width:70px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font-family:inherit" placeholder="Ajar">
+      <input type="number" id="bkdP${i}" value="${d.penelitian}" min="0" style="width:70px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font-family:inherit" placeholder="Penelitian">
+      <input type="number" id="bkdG${i}" value="${d.pengabdian}" min="0" style="width:70px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font-family:inherit" placeholder="Pengabdian">
+      <button class="mini-btn del" onclick="delBKD(${i})">🗑️</button>
+    </div>`).join("");
+}
+function addBKD(){
+  DATA.bkd.push({ tahun:String(new Date().getFullYear()), ajar:0, penelitian:0, pengabdian:0 });
+  refreshABKD();
+  toast("Baris ditambahkan — jangan lupa Simpan Semua");
+}
+function saveBKD(){
+  DATA.bkd = DATA.bkd.map((d,i) => ({
+    tahun: $("#bkdT"+i).value.trim() || d.tahun,
+    ajar: Number($("#bkdA"+i).value)||0,
+    penelitian: Number($("#bkdP"+i).value)||0,
+    pengabdian: Number($("#bkdG"+i).value)||0
+  }));
+  saveData();
+  refreshABKD();
+  toast("BKD tersimpan ✅");
+}
+function delBKD(i){
+  if(!confirm("Hapus baris tahun ini?")) return;
+  DATA.bkd.splice(i,1);
+  refreshABKD();
+  toast("Baris dihapus — klik Simpan Semua");
+}
+
+/* ---------- GALERI ---------- */
+function adminGaleri(){
+  return `
+    <h3>Galeri</h3>
+    <p class="hint">Kelola foto dokumentasi kegiatan.</p>
+    <div class="admin-list" id="agalList"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="editGal(-1)">➕ Tambah Foto</button>
+    </div>
+    <div id="agalForm" style="margin-top:18px"></div>`;
+}
+function refreshAGal(){
+  const l = $("#agalList");
+  if(!l) return;
+  l.innerHTML = DATA.galeri.map((g,i) => `
+    <div class="admin-item">
+      <div class="t">${esc(g.judul)} <span class="s">• ${esc(g.kategori)} • ${esc(g.sub)}</span></div>
+      <div class="acts">
+        <button class="mini-btn" onclick="editGal(${i})">✏️</button>
+        <button class="mini-btn del" onclick="delGal(${i})">🗑️</button>
+      </div>
+    </div>`).join("") || `<p style="color:var(--muted);font-size:.85rem">Belum ada foto.</p>`;
+}
+function editGal(i){
+  const g = i>=0 ? DATA.galeri[i] : { src:"", emoji:"🖼️", judul:"", sub:"", kategori:"Pengabdian" };
+  $("#agalForm").innerHTML = `
+    <div class="field"><label>Path Foto (mis. assets/galeri/foto.jpg atau URL https://...)</label><input id="galSrc" value="${esc(g.src)}"></div>
+    <div class="field"><label>Judul</label><input id="galJudul" value="${esc(g.judul)}"></div>
+    <div class="field-row">
+      <div class="field"><label>Subjudul / Lokasi</label><input id="galSub" value="${esc(g.sub)}"></div>
+      <div class="field"><label>Kategori</label>
+        <select id="galKat">
+          ${["Pengajaran","Penelitian","Pengabdian"].map(k=>`<option${g.kategori===k?" selected":""}>${k}</option>`).join("")}
+        </select>
+      </div>
+    </div>
+    <div class="field"><label>Emoji Fallback</label><input id="galEmoji" value="${esc(g.emoji)}"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="saveGal(${i})">💾 Simpan</button>
+      <button class="btn" onclick="cancelGalForm()">Batal</button>
+    </div>`;
+  refreshAGal();
+}
+function cancelGalForm(){ $("#agalForm").innerHTML = ""; }
+function saveGal(i){
+  const obj = {
+    src: $("#galSrc").value.trim(),
+    judul: $("#galJudul").value.trim(),
+    sub: $("#galSub").value.trim(),
+    kategori: $("#galKat").value,
+    emoji: $("#galEmoji").value.trim()||"🖼️"
+  };
+  if(!obj.judul){ toast("Judul wajib diisi"); return; }
+  if(i>=0) DATA.galeri[i] = obj; else DATA.galeri.push(obj);
+  saveData();
+  $("#agalForm").innerHTML = "";
+  refreshAGal();
+  toast("Foto tersimpan ✅");
+}
+function delGal(i){
+  if(!confirm("Hapus foto ini?")) return;
+  DATA.galeri.splice(i,1);
+  saveData();
+  refreshAGal();
+  toast("Terhapus 🗑️");
+}
+
+/* ---------- KONTAK ---------- */
+function adminKontak(){
+  const k = DATA.kontak;
+  return `
+    <h3>Kontak</h3>
+    <p class="hint">Ubah email dan tautan profil.</p>
+    <div class="field"><label>Email</label><input id="kEmail" value="${esc(k.email)}"></div>
+    <div class="field"><label>ORCID</label><input id="kOrcid" value="${esc(k.orcid)}"></div>
+    <div class="field"><label>Google Scholar</label><input id="kScholar" value="${esc(k.scholar)}"></div>
+    <div class="field"><label>SINTA</label><input id="kSinta" value="${esc(k.sinta)}"></div>
+    <div class="field"><label>LinkedIn</label><input id="kLinkedin" value="${esc(k.linkedin)}"></div>
+    <div class="field"><label>Institusi</label><input id="kInstansi" value="${esc(k.instansi)}"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="saveKontak()">💾 Simpan Kontak</button>
+    </div>`;
+}
+function saveKontak(){
+  DATA.kontak.email = $("#kEmail").value.trim();
+  DATA.kontak.orcid = $("#kOrcid").value.trim();
+  DATA.kontak.scholar = $("#kScholar").value.trim();
+  DATA.kontak.sinta = $("#kSinta").value.trim();
+  DATA.kontak.linkedin = $("#kLinkedin").value.trim();
+  DATA.kontak.instansi = $("#kInstansi").value.trim();
+  saveData();
+  toast("Kontak tersimpan ✅");
+}
+
+/* ---------- GANTI PASSWORD ---------- */
+function adminPassword(){
+  return `
+    <h3>🔑 Ganti Password</h3>
+    <p class="hint">Password disimpan sebagai hash SHA-256 di browser (localStorage).</p>
+    <div class="field"><label>Password Lama</label><input id="pwOld" type="password" autocomplete="off"></div>
+    <div class="field"><label>Password Baru (min. 4 karakter)</label><input id="pwNew" type="password" autocomplete="off"></div>
+    <div class="field"><label>Konfirmasi Password Baru</label><input id="pwNew2" type="password" autocomplete="off"></div>
+    <div class="admin-actions">
+      <button class="btn btn-primary" onclick="changePassword()">💾 Simpan Password Baru</button>
+    </div>
+    <p style="margin-top:16px;font-size:.78rem;color:var(--muted)">💡 Jika lupa password: hapus data situs di browser (localStorage) atau gunakan fitur Reset di tab Backup/Import — password kembali ke default <code>admin123</code>.</p>`;
+}
+async function changePassword(){
+  const oldVal = $("#pwOld").value;
+  const newVal = $("#pwNew").value;
+  const newVal2 = $("#pwNew2").value;
+
+  const ok = await verifyPassword(oldVal);
+  if(!ok){ toast("Password lama salah ❌"); return; }
+  if(newVal.length < 4){ toast("Password baru minimal 4 karakter"); return; }
+  if(newVal !== newVal2){ toast("Konfirmasi password tidak cocok"); return; }
+
+  DATA.auth.passHash = await sha256(newVal);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(DATA));
+  toast("Password berhasil diubah ✅");
+  $("#pwOld").value = "";
+  $("#pwNew").value = "";
+  $("#pwNew2").value = "";
+}
+
+/* ---------- BACKUP ---------- */
+function adminBackup(){
+  return `
+    <h3>Backup / Import Data</h3>
+    <p class="hint">Export data ke file JSON untuk backup, atau import dari file JSON sebelumnya.</p>
+    <div class="admin-actions" style="border-top:none;padding-top:0;margin-top:0">
+      <button class="btn btn-primary" onclick="exportJSON()">⬇️ Export JSON</button>
+      <button class="btn" onclick="document.getElementById('importFile').click()">⬆️ Import JSON</button>
+      <input type="file" id="importFile" accept=".json" style="display:none" onchange="importJSON(event)">
+      <button class="btn btn-danger" onclick="resetData()">♻️ Reset ke Default</button>
+    </div>
+    <p style="margin-top:18px;font-size:.8rem;color:var(--muted)">💡 Data tersimpan di localStorage browser ini. Untuk pindah perangkat, gunakan Export lalu Import.</p>`;
+}
+function exportJSON(){
+  const blob = new Blob([JSON.stringify(DATA, null, 2)], {type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `portofolio-wachid-${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  toast("File JSON diunduh ✅");
+}
+function importJSON(e){
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    try{
+      const parsed = JSON.parse(ev.target.result);
+      if(!parsed.profil || !parsed.mk){ throw new Error("Format tidak valid"); }
+      parsed.mk = (parsed.mk||[]).map(m => ({ ...m, materi: m.materi || [] }));
+      parsed.auth = parsed.auth || { passHash: "" };
+      DATA = parsed;
+      saveData();
+      toast("Data berhasil diimport ✅");
+      renderAdmin();
+    }catch(err){
+      toast("Gagal import: " + err.message);
+    }
+  };
+  reader.readAsText(file);
+  e.target.value = "";
+}
+
+/* =========================================================
+   INIT
+   ========================================================= */
+renderAll();
+checkAdminRoute();
+</script>
+</body>
+</html>
