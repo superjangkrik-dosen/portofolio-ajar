@@ -1,0 +1,75 @@
+{
+  "background_color": "#f8fafc",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "description": "Portofolio ajar dan Tri Dharma Perguruan Tinggi Wachid Hasyim, Dosen Teknik Sipil Universitas Wiralodra Indramayu.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "lang": "id",
+  "name": "Portofolio Ajar — Wachid Hasyim",
+  "orientation": "any",
+  "scope": "./",
+  "short_name": "Wachid Hasyim",
+  "shortcuts": [
+    {
+      "description": "Mata kuliah dan materi per pertemuan",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png"
+        }
+      ],
+      "name": "Portofolio Ajar",
+      "short_name": "Ajar",
+      "url": "./#/ajar"
+    },
+    {
+      "description": "Rekap beban kerja dosen",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png"
+        }
+      ],
+      "name": "Dashboard BKD",
+      "short_name": "BKD",
+      "url": "./#/bkd"
+    },
+    {
+      "description": "Email dan profil akademik",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png"
+        }
+      ],
+      "name": "Kontak",
+      "short_name": "Kontak",
+      "url": "./#/kontak"
+    }
+  ],
+  "start_url": "./#/beranda",
+  "theme_color": "#0f2a4a"
+}
