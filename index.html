@@ -1447,5 +1447,24 @@ function importJSON(e){
 renderAll();
 checkAdminRoute();
 </script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+
+async function shareApp() {
+  if (navigator.share) {
+    await navigator.share({
+      title: 'Portofolio Ajar',
+      text: 'Lihat portofolio ajar ini',
+      url: location.href
+    });
+  } else {
+    alert('Copy link ini: ' + location.href);
+  }
+}
+</script>
+  
 </body>
+  <button onclick="shareApp()">Share ke HP Lain</button>
 </html>
