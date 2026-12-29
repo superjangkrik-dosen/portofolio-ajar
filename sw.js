@@ -4,7 +4,7 @@
    supaya HP pengguna mengambil versi terbaru.
    Contoh: "wachid-portofolio-v1" -> "wachid-portofolio-v2"
    ========================================================= */
-const CACHE = "wachid-portofolio-v1";
+const CACHE = "wachid-portofolio-v2";
 
 /* File inti yang disimpan untuk mode offline.
    assets/foto.jpg & assets/galeri/* ikut tersimpan otomatis

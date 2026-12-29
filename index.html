@@ -2,17 +2,8 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wachid Hasyim — Portofolio Ajar | Teknik Sipil, Universitas Wiralodra</title>
-<!-- ===== PWA ===== -->
-<meta name="theme-color" content="#0f2a4a">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Wachid Hasyim">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <meta name="description" content="Portofolio ajar dan Tri Dharma Perguruan Tinggi Wachid Hasyim, Dosen Teknik Sipil Universitas Wiralodra Indramayu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -139,20 +130,10 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
 .mat-row{display:grid;grid-template-columns:64px 1fr 1.4fr 34px;gap:8px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
 @media(max-width:600px){.mat-row{grid-template-columns:1fr}}
 .mat-row input{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font-family:inherit;width:100%}
-/* ===== PWA ===== */
-nav{padding-top:env(safe-area-inset-top)}
-body{padding-bottom:env(safe-area-inset-bottom)}
-.install-btn{display:none!important}
-body.can-install .install-btn{display:inline-block!important}
-body.standalone .install-btn{display:none!important}
-#offlineBar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(90px);background:#b45309;color:#fff;padding:9px 18px;border-radius:999px;font-size:.8rem;font-weight:700;z-index:250;opacity:0;transition:.35s;pointer-events:none;white-space:nowrap;max-width:94vw}
-body.offline #offlineBar{opacity:1;transform:translateX(-50%)}
-@media(display-mode:standalone){.hero{padding-top:8px}}
-@media print{nav,.cta,.tabs,.btn,.lb,.admin-overlay,.toast,.menu-grid,#offlineBar{display:none!important}body{background:#fff;color:#000}.page{display:block!important;padding:20px 0;min-height:auto;break-before:page}.page:first-of-type{break-before:auto}.card,.item,.chart-wrap,.stat,.mk-card{box-shadow:none}.mk-body{max-height:none!important}}
+@media print{nav,.cta,.tabs,.btn,.lb,.admin-overlay,.toast,.menu-grid{display:none!important}body{background:#fff;color:#000}.page{display:block!important;padding:20px 0;min-height:auto;break-before:page}.page:first-of-type{break-before:auto}.card,.item,.chart-wrap,.stat,.mk-card{box-shadow:none}.mk-body{max-height:none!important}}
 </style>
 </head>
 <body>
-<div id="offlineBar">📴 Mode offline — menampilkan data tersimpan</div>
 <nav><div class="container nav-in">
 <a class="brand" href="#/beranda">Wachid Hasyim</a>
 <div class="nav-links" id="navLinks">
@@ -163,7 +144,6 @@ body.offline #offlineBar{opacity:1;transform:translateX(-50%)}
 <a href="#/galeri" data-route="galeri">Galeri</a><a href="#/kontak" data-route="kontak">Kontak</a>
 </div>
 <div class="nav-actions">
-<button class="btn install-btn" onclick="installPWA()" title="Install aplikasi">📲 Install</button>
 <button class="btn" id="themeBtn" title="Ganti tema">🌙</button>
 <button class="btn" onclick="shareApp()" title="Bagikan">🔗</button>
 <button class="btn btn-primary" onclick="window.print()">🖨 CV</button>
@@ -243,7 +223,6 @@ body.offline #offlineBar{opacity:1;transform:translateX(-50%)}
 </main>
 
 <footer><div>© <span id="year"></span> Wachid Hasyim — Program Studi Teknik Sipil, Universitas Wiralodra Indramayu.</div>
-<button class="btn install-btn" onclick="installPWA()">📲 Install Aplikasi</button>
 <button class="btn" onclick="shareApp()">🔗 Bagikan Portofolio Ini</button></footer>
 
 <div class="lb" id="lightbox"><span class="close" onclick="closeLB()">×</span><img id="lbImg" src="" alt=""><div class="lcap" id="lbCap"></div></div>
@@ -340,12 +319,15 @@ const themeBtn=$("#themeBtn");try{const t=localStorage.getItem("theme");if(t)doc
 themeBtn.textContent=document.documentElement.getAttribute("data-theme")==="dark"?"☀":"🌙";
 themeBtn.onclick=()=>{const c=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",c);try{localStorage.setItem("theme",c)}catch(e){}themeBtn.textContent=c==="dark"?"☀":"🌙"};
 $("#year").textContent=new Date().getFullYear();
-/* ADMIN #/adminku / Ctrl+Shift+A, default admin123 */
+/* ADMIN #/adminku / Ctrl+Shift+A / ketuk brand 5x, default admin123 */
 let adminLoggedIn=false;try{adminLoggedIn=sessionStorage.getItem("admin_logged")==="1"}catch(e){}
 let adminTab="profil";
 function openAdmin(){$("#adminOverlay").classList.add("open");adminLoggedIn?renderAdmin():renderAdminLogin()}
 function closeAdmin(){$("#adminOverlay").classList.remove("open");if(location.hash.replace(/^#\/?/,"").toLowerCase()==="adminku")location.hash="#/"+currentRoute}
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeLB();if($("#adminOverlay").classList.contains("open"))closeAdmin()}if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==="a"){e.preventDefault();openAdmin()}});
+/* PWA: ketuk nama/brand di kiri atas 5x untuk membuka admin */
+let brandTapCount=0,brandTapTimer=null;
+document.querySelector(".brand")?.addEventListener("click",()=>{brandTapCount++;clearTimeout(brandTapTimer);if(brandTapCount>=5){brandTapCount=0;openAdmin();return}brandTapTimer=setTimeout(()=>brandTapCount=0,2000)});
 $("#adminOverlay").addEventListener("click",e=>{if(e.target.id==="adminOverlay")closeAdmin()});
 function renderAdminLogin(){$("#adminContent").innerHTML=`<div class="admin-login"><div style="font-size:3rem">🔒</div><h3>Masuk Admin</h3><p class="hint">Masukkan kata sandi untuk mengelola konten.</p><input type="password" id="adminPass" placeholder="Kata sandi" onkeydown="if(event.key==='Enter')tryLogin()"><button class="btn btn-primary" style="width:100%" onclick="tryLogin()">Masuk</button><p class="hint" style="margin-top:14px">Lupa password? Hapus localStorage browser atau reset data.</p></div>`;setTimeout(()=>$("#adminPass")?.focus(),50)}
 async function tryLogin(){if(await verifyPassword($("#adminPass").value)){adminLoggedIn=true;try{sessionStorage.setItem("admin_logged","1")}catch(e){}renderAdmin();toast("Selamat datang, Admin 👋")}else toast("Kata sandi salah ❌")}
@@ -424,58 +406,6 @@ function adminBackup(){return `<h3>Backup / Import</h3><p class="hint">Export/im
 <button class="btn btn-danger" onclick="resetData()">♻ Reset ke Default</button></div>`}
 function exportJSON(){const u=URL.createObjectURL(new Blob([JSON.stringify(DATA,null,2)],{type:"application/json"})),a=document.createElement("a");a.href=u;a.download="portofolio-wachid-"+new Date().toISOString().slice(0,10)+".json";a.click();URL.revokeObjectURL(u);toast("JSON diunduh ✅")}
 function importJSON(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=ev=>{try{const p=JSON.parse(ev.target.result);if(!p.profil||!p.mk)throw new Error("Format tidak valid");p.mk=p.mk.map(m=>({...m,materi:m.materi||[]}));p.auth=p.auth||{passHash:""};DATA=p;saveData();renderAdmin();toast("Import berhasil ✅")}catch(err){toast("Gagal import: "+err.message)}};r.readAsText(f);e.target.value=""}
-/* =========================================================
-   PWA — install prompt, offline indicator, service worker
-   Syarat install di Android: HTTPS + manifest.webmanifest
-   + sw.js + icons/ berada di folder yang sama dengan HTML ini.
-   Buka file lokal (file://) tidak akan memunculkan install.
-   ========================================================= */
-let deferredPrompt=null;
-const isStandalone=window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;
-if(isStandalone)document.body.classList.add("standalone");
-window.addEventListener("beforeinstallprompt",e=>{
-  e.preventDefault();            // tahan prompt bawaan Chrome
-  deferredPrompt=e;              // simpan untuk tombol 📲 Install
-  document.body.classList.add("can-install");
-});
-async function installPWA(){
-  if(!deferredPrompt){
-    toast("Buka menu ⋮ Chrome → Install app / Tambahkan ke layar utama");
-    return;
-  }
-  deferredPrompt.prompt();
-  const {outcome}=await deferredPrompt.userChoice;
-  if(outcome==="accepted")toast("Menginstall aplikasi…");
-  deferredPrompt=null;
-  document.body.classList.remove("can-install");
-}
-window.addEventListener("appinstalled",()=>{
-  deferredPrompt=null;
-  document.body.classList.remove("can-install");
-  toast("Berhasil diinstall ✅ Buka dari layar utama ya");
-});
-function updateOnlineStatus(){
-  document.body.classList.toggle("offline",!navigator.onLine);
-}
-window.addEventListener("online",()=>{updateOnlineStatus();toast("Kembali online ✅")});
-window.addEventListener("offline",updateOnlineStatus);
-updateOnlineStatus();
-if("serviceWorker" in navigator&&location.protocol.startsWith("http")){
-  window.addEventListener("load",async()=>{
-    try{
-      const reg=await navigator.serviceWorker.register("sw.js",{scope:"./"});
-      reg.addEventListener("updatefound",()=>{
-        const sw=reg.installing;
-        if(!sw)return;
-        sw.addEventListener("statechange",()=>{
-          if(sw.state==="installed"&&navigator.serviceWorker.controller){
-            toast("Versi baru tersedia — tutup lalu buka lagi aplikasinya");
-          }
-        });
-      });
-    }catch(err){console.warn("Service worker gagal didaftarkan:",err)}
-  });
-}
 renderAll();handleRoute();
 </script>
 </body>
